@@ -37,7 +37,10 @@ html, body {
   height: auto;
 }
 
-
+.logo {
+  width:auto; 
+  height:auto;
+}
 
 h2 {
   text-align: center;
